@@ -1,7 +1,4 @@
 # Automated Student Result Management & Performance Analytics System
-
-**Group:** G11 · **Project:** P2 · **Members:** FM1111, FM1214
-
 ## Problem statement
 Colleges receive bulk marks files full of inconsistent entries. This system ingests the
 raw CSV, validates it, computes grades and CGPA, flags at-risk students, prints class-wide
