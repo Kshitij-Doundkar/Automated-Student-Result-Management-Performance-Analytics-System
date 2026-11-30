@@ -31,9 +31,9 @@ python main.py
 4. Marks `^\s*(\d{1,3}(?:\.\d+)?)\s*\*?\s*$` and `AB`
 
 ## Charts
-![Score distribution](outputs/score_distribution.png)
-![Subject performance](outputs/subject_performance.png)
-![Grades](outputs/grade_distribution.png)
+![Score distribution](Graphs/score_distribution.png)
+![Subject performance](Graphs/subject_performance.png)
+![Grades](Graphs/grade_distribution.png)
 
 ## Screenshots
 Add at least two terminal screenshots to `screenshots/` and link them here.
