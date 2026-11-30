@@ -1,0 +1,118 @@
+roll_no,name,email,mobile,Python,DBMS,Mathematics,Networks,Statistics,valid_mobile,valid_email,Python_grade,DBMS_grade,Mathematics_grade,Networks_grade,Statistics_grade,CGPA,total,percentage,result,at_risk,risk_reasons
+PG24CS117,Anita Joshi,anita117@college.edu,6951253434,56.0,57.0,66.0,87.0,65.0,True,True,B,B,B+,A+,B+,6.88,331.0,66.2,PASS,False,
+PG24CS055,Pooja Pawar,pooja55@college.edu,8062806274,39.0,47.0,32.0,18.0,53.0,True,True,F,C,F,F,B,2.0,189.0,37.8,FAIL,True,"Failed: Python, Mathematics, Networks; Overall below 50%"
+PG24CS071,Isha Pawar,isha71@college.edu,8669329449,50.0,84.0,51.0,65.0,42.0,True,True,B,A+,B,B+,C,6.81,292.0,58.4,PASS,False,
+PG24CS113,Nikhil Joshi,nikhil113@college.edu,658056409,41.0,42.0,40.0,30.0,12.0,False,True,C,C,C,F,F,3.44,165.0,33.0,FAIL,True,"Failed: Networks, Statistics; Overall below 50%"
+PG24CS040,Sneha Jadhav,sneha40@college.edu,6311657352,64.0,78.0,70.0,50.0,67.0,True,True,B+,A,A,B,B+,7.25,329.0,65.8,PASS,False,
+PG24CS011,Arjun Shinde,arjun11@college.edu,7685290680,91.0,89.0,79.0,74.0,78.0,True,True,O,A+,A,A,A,8.75,411.0,82.2,PASS,False,
+PG24CS073,Riya Deshmukh,riya73@college.edu,694211679,65.0,78.0,60.0,72.0,61.0,False,True,B+,A,B+,A,B+,7.44,336.0,67.2,PASS,False,
+PG24CS035,Sahil Patil,sahil35@college.edu,6934278352,54.0,98.0,51.0,69.0,49.0,True,True,B,O,B,B+,C,7.06,321.0,64.2,PASS,False,
+PG24CS086,Karan More,karan86@college.edu,7659474268,84.0,50.0,70.0,65.0,46.0,True,True,A+,B,A,B+,C,7.19,315.0,63.0,PASS,False,
+PG24CS076,Karan More,karan76@college.edu,12345,83.0,86.0,87.0,100.0,66.0,False,True,A+,A+,A+,O,B+,8.94,422.0,84.4,PASS,False,
+PG24CS059,Riya Jadhav,riya59@college.edu,6037444513,60.0,52.0,58.0,39.0,47.0,True,True,B+,B,B,F,C,5.0,256.0,51.2,FAIL,True,Failed: Networks
+PG24CS118,Aarav More,aarav118@college.edu,8886923773,76.0,100.0,98.0,73.0,92.0,True,True,A,O,O,A,O,9.12,439.0,87.8,PASS,False,
+PG24CS045,Anita Shinde,anita45#college.edu,8194634144,48.0,56.0,47.0,45.0,44.0,True,False,C,B,C,C,C,5.25,240.0,48.0,PASS,True,Overall below 50%
+PG24CS112,Nikhil Jadhav,nikhil112@college.edu,6377044148,58.0,88.0,55.0,79.0,92.0,True,True,B,A+,B,A,O,7.62,372.0,74.4,PASS,False,
+PG24CS026,Isha Patil,isha26@college.edu,9227746976,53.0,19.0,43.0,37.0,30.0,True,True,B,F,C,F,F,2.44,182.0,36.4,FAIL,True,"Failed: DBMS, Networks, Statistics; Overall below 50%"
+PG24CS107,Aarav Pawar,aarav107@college.edu,7924166648,62.0,63.0,84.0,75.0,,True,True,B+,B+,A+,A,AB,6.69,284.0,56.8,FAIL,True,Absent/missing: Statistics
+PG24CS002,Arjun Patil,arjun2@college.edu,12345,73.0,72.0,53.0,70.0,74.0,False,True,A,A,B,A,A,7.62,342.0,68.4,PASS,False,
+PG24CS100,Anita Kulkarni,anita100@college.edu,9160661010,63.0,42.0,65.0,68.0,39.0,True,True,B+,C,B+,B+,F,5.62,277.0,55.4,FAIL,True,Failed: Statistics
+PG24CS010,Rohan Patil,rohan10@college.edu,6022988318,50.0,,60.0,56.0,82.0,True,True,B,AB,B+,B,A+,5.06,248.0,49.6,FAIL,True,Absent/missing: DBMS; Overall below 50%
+PG24CS099,Rohan Patil,rohan99#college.edu,7007565470,89.0,73.0,87.0,81.0,59.0,True,False,A+,A,A+,A+,B,8.38,389.0,77.8,PASS,False,
+PG24CS013,Sneha Pawar,sneha13@college.edu,7193882632,62.0,63.0,86.0,71.0,76.0,True,True,B+,B+,A+,A,A,7.69,358.0,71.6,PASS,False,
+PG24CS032,Nikhil Pawar,nikhil32@college.edu,9800699740,45.0,44.0,71.0,67.0,53.0,True,True,C,C,A,B+,B,6.06,280.0,56.0,PASS,False,
+PG24CS103,Neha Kulkarni,neha103@college.edu,7190566037,59.0,52.0,64.0,92.0,46.0,True,True,B,B,B+,O,C,6.81,313.0,62.6,PASS,False,
+PG24CS068,Meera Patil,meera68@college.edu,9170594984,32.0,29.0,56.0,22.0,30.0,True,True,F,F,B,F,F,1.12,169.0,33.8,FAIL,True,"Failed: Python, DBMS, Networks, Statistics; Overall below 50%"
+PG24CS016,Meera Kulkarni,meera16#college.edu,9674857331,49.0,88.0,47.0,77.0,49.0,True,False,C,A+,C,A,C,6.56,310.0,62.0,PASS,False,
+PG24CS003,Meera Joshi,meera3@college.edu,768720322,92.0,76.0,72.0,83.0,94.0,False,True,O,A,A,A+,O,8.94,417.0,83.4,PASS,False,
+PG24CS081,Diya Deshmukh,diya81@college.edu,9001447580,34.0,64.0,84.0,62.0,59.0,True,True,F,B+,A+,B+,B,5.5,303.0,60.6,FAIL,True,Failed: Python
+PG24CS069,Isha Patil,isha69@college.edu,9178202693,100.0,51.0,75.0,76.0,100.0,True,True,O,B,A,A,O,8.25,402.0,80.4,PASS,False,
+PG24CS116,Sneha Jadhav,sneha116@college.edu,781494968,45.0,75.0,68.0,60.0,78.0,False,True,C,A,B+,B+,A,6.88,326.0,65.2,PASS,False,
+PG24CS021,Meera Deshmukh,meera21@college.edu,6750560604,92.0,55.0,97.0,82.0,89.0,True,True,O,B,O,A+,A+,8.69,415.0,83.0,PASS,False,
+PG24CS079,Riya Joshi,riya79@college.edu,7956008967,63.0,,85.0,49.0,77.0,True,True,B+,AB,A+,C,A,5.38,274.0,54.8,FAIL,True,Absent/missing: DBMS
+PG24CS056,Isha Shinde,isha56@college.edu,8364630839,56.0,42.0,35.0,44.0,17.0,True,True,B,C,F,C,F,3.69,194.0,38.8,FAIL,True,"Failed: Mathematics, Statistics; Overall below 50%"
+PG24CS090,Nikhil Pawar,nikhil90@college.edu,8341689563,96.0,62.0,73.0,55.0,61.0,True,True,O,B+,A,B,B+,7.75,347.0,69.4,PASS,False,
+PG24CS030,Kabir Pawar,kabir30@college.edu,7827495822,76.0,70.0,78.0,61.0,72.0,True,True,A,A,A,B+,A,7.81,357.0,71.4,PASS,False,
+PG24CS058,Neha Kulkarni,neha58@college.edu,9179899675,43.0,69.0,75.0,50.0,64.0,True,True,C,B+,A,B,B+,6.5,301.0,60.2,PASS,False,
+PG24CS053,Diya Kulkarni,diya53@college.edu,9084565720,79.0,75.0,86.0,84.0,62.0,True,True,A,A,A+,A+,B+,8.25,386.0,77.2,PASS,False,
+PG24CS024,Pooja Deshmukh,pooja24@college.edu,8105295618,41.0,40.0,47.0,85.0,64.0,True,True,C,C,C,A+,B+,6.0,277.0,55.4,PASS,False,
+PG24CS074,Meera Patil,meera74@college.edu,9655823297,70.0,44.0,,67.0,71.0,True,True,A,C,AB,B+,A,5.56,252.0,50.4,FAIL,True,Absent/missing: Mathematics
+PG24CS027,Sneha Jadhav,sneha27@college.edu,8540043209,56.0,100.0,44.0,84.0,67.0,True,True,B,O,C,A+,B+,7.5,351.0,70.2,PASS,False,
+PG24CS120,Rohan Shinde,rohan120#college.edu,786624077,65.0,72.0,73.0,61.0,100.0,False,False,B+,A,A,B+,O,7.81,371.0,74.2,PASS,False,
+PG24CS063,Pooja Jadhav,pooja63@college.edu,9201123400,64.0,63.0,80.0,75.0,49.0,True,True,B+,B+,A+,A,C,7.31,331.0,66.2,PASS,False,
+PG24CS023,Neha Jadhav,neha23@college.edu,7426353953,86.0,73.0,92.0,91.0,64.0,True,True,A+,A,O,O,B+,8.88,406.0,81.2,PASS,False,
+PG24CS015,Kabir Kulkarni,kabir15@college.edu,7635024564,69.0,32.0,67.0,76.0,71.0,True,True,B+,F,B+,A,A,5.56,315.0,63.0,FAIL,True,Failed: DBMS
+PG24CS006,Isha Shinde,isha6@college.edu,7976736384,,96.0,,,73.0,True,True,AB,O,AB,AB,A,3.5,169.0,33.8,FAIL,True,"Absent/missing: Python, Mathematics, Networks; Overall below 50%"
+PG24CS094,Meera Pawar,meera94@college.edu,8630774768,85.0,51.0,61.0,95.0,72.0,True,True,A+,B,B+,O,A,7.94,364.0,72.8,PASS,False,
+PG24CS104,Anita More,anita104@college.edu,656350612,62.0,42.0,25.0,43.0,33.0,False,True,B+,C,F,C,F,3.94,205.0,41.0,FAIL,True,"Failed: Mathematics, Statistics; Overall below 50%"
+PG24CS070,Nikhil Shinde,nikhil70@college.edu,12345,,58.0,79.0,53.0,60.0,False,True,AB,B,A,B,B+,5.0,250.0,50.0,FAIL,True,Absent/missing: Python
+PG24CS049,Kabir Deshmukh,kabir49@college.edu,8868765643,43.0,68.0,94.0,64.0,65.0,True,True,C,B+,O,B+,B+,7.06,334.0,66.8,PASS,False,
+PG24CS110,Nikhil Patil,nikhil110@college.edu,7788939313,34.0,88.0,57.0,81.0,97.0,True,True,F,A+,B,A+,O,6.31,357.0,71.4,FAIL,True,Failed: Python
+PG24CS047,Pooja Jadhav,pooja47@college.edu,8088654578,88.0,75.0,72.0,88.0,84.0,True,True,A+,A,A,A+,A+,8.56,407.0,81.4,PASS,False,
+PG24CS017,Sahil More,sahil17@college.edu,9858742267,79.0,73.0,79.0,66.0,90.0,True,True,A,A,A,B+,O,8.06,387.0,77.4,PASS,False,
+PG24CS109,Isha Joshi,isha109@college.edu,8907955198,79.0,74.0,81.0,80.0,80.0,True,True,A,A,A+,A+,A+,8.5,394.0,78.8,PASS,False,
+PG24CS098,Meera Shinde,meera98@college.edu,8261367723,90.0,,82.0,64.0,82.0,True,True,O,AB,A+,B+,A+,6.62,318.0,63.6,FAIL,True,Absent/missing: DBMS
+PG24CS111,Isha Pawar,isha111@college.edu,7107587513,90.0,68.0,67.0,83.0,78.0,True,True,O,B+,B+,A+,A,8.25,386.0,77.2,PASS,False,
+PG24CS007,Neha Kulkarni,neha7@college.edu,9244063480,60.0,82.0,69.0,67.0,77.0,True,True,B+,A+,B+,B+,A,7.62,355.0,71.0,PASS,False,
+PG24CS019,Karan Joshi,karan19@college.edu,6956048123,70.0,65.0,49.0,65.0,43.0,True,True,A,B+,C,B+,C,6.62,292.0,58.4,PASS,False,
+PG24CS012,Kabir Pawar,kabir12@college.edu,682217846,83.0,100.0,76.0,79.0,67.0,False,True,A+,O,A,A,B+,8.62,405.0,81.0,PASS,False,
+PG24CS093,Anita Joshi,anita93@college.edu,7855519259,64.0,82.0,72.0,90.0,83.0,True,True,B+,A+,A,O,A+,8.5,391.0,78.2,PASS,False,
+PG24CS057,Rohan Kulkarni,rohan57@college.edu,9901434013,66.0,73.0,69.0,76.0,66.0,True,True,B+,A,B+,A,B+,7.44,350.0,70.0,PASS,False,
+PG24CS043,Rohan Joshi,rohan43@college.edu,6724337750,96.0,64.0,65.0,64.0,81.0,True,True,O,B+,B+,B+,A+,8.0,370.0,74.0,PASS,False,
+PG24CS115,Arjun Patil,arjun115@college.edu,6035955884,64.0,33.0,66.0,80.0,49.0,True,True,B+,F,B+,A+,C,5.38,292.0,58.4,FAIL,True,Failed: DBMS
+PG24CS022,Arjun More,arjun22@college.edu,6247563434,56.0,68.0,90.0,62.0,70.0,True,True,B,B+,O,B+,A,7.44,346.0,69.2,PASS,False,
+PG24CS089,Isha Joshi,isha89@college.edu,9241640615,77.0,84.0,,100.0,95.0,True,True,A,A+,AB,O,O,7.38,356.0,71.2,FAIL,True,Absent/missing: Mathematics
+PG24CS065,Pooja Patil,pooja65@college.edu,12345,21.0,67.0,57.0,35.0,68.0,False,True,F,B+,B,F,B+,3.75,248.0,49.6,FAIL,True,"Failed: Python, Networks; Overall below 50%"
+PG24CS046,Kabir Kulkarni,kabir46@college.edu,767617477,80.0,72.0,70.0,88.0,89.0,False,True,A+,A,A,A+,A+,8.56,399.0,79.8,PASS,False,
+PG24CS061,Arjun Kulkarni,arjun61@college.edu,6462948620,74.0,63.0,74.0,68.0,50.0,True,True,A,B+,A,B+,B,7.31,329.0,65.8,PASS,False,
+PG24CS029,Diya Kulkarni,diya29@college.edu,8461962155,51.0,83.0,62.0,48.0,70.0,True,True,B,A+,B+,C,A,7.0,314.0,62.8,PASS,False,
+PG24CS097,Riya Shinde,riya97@college.edu,766056132,29.0,26.0,39.0,52.0,51.0,False,True,F,F,F,B,B,1.88,197.0,39.4,FAIL,True,"Failed: Python, DBMS, Mathematics; Overall below 50%"
+PG24CS101,Rohan Shinde,rohan101@college.edu,6450811786,76.0,,64.0,43.0,87.0,True,True,A,AB,B+,C,A+,5.38,270.0,54.0,FAIL,True,Absent/missing: DBMS
+PG24CS005,Isha Deshmukh,isha5@college.edu,717575030,11.0,31.0,38.0,,41.0,False,True,F,F,F,AB,C,0.62,121.0,24.2,FAIL,True,"Failed: Python, DBMS, Mathematics; Absent/missing: Networks; Overall below 50%"
+PG24CS050,Diya More,diya50@college.edu,12345,56.0,81.0,57.0,100.0,76.0,False,True,B,A+,B,O,A,7.75,370.0,74.0,PASS,False,
+PG24CS095,Vikram Jadhav,vikram95@college.edu,8518787068,68.0,55.0,59.0,77.0,46.0,True,True,B+,B,B,A,C,6.5,305.0,61.0,PASS,False,
+PG24CS054,Karan More,karan54#college.edu,6376773058,33.0,14.0,40.0,58.0,45.0,True,False,F,F,C,B,C,2.69,190.0,38.0,FAIL,True,"Failed: Python, DBMS; Overall below 50%"
+PG24CS092,Neha Deshmukh,neha92@college.edu,857742476,42.0,50.0,80.0,71.0,69.0,False,True,C,B,A+,A,B+,6.81,312.0,62.4,PASS,False,
+PG24CS038,Diya Pawar,diya38@college.edu,9026903972,71.0,60.0,69.0,87.0,64.0,True,True,A,B+,B+,A+,B+,7.62,351.0,70.2,PASS,False,
+PG24CS064,Riya Joshi,riya64@college.edu,6013446536,54.0,23.0,12.0,3.0,20.0,True,True,B,F,F,F,F,1.5,112.0,22.4,FAIL,True,"Failed: DBMS, Mathematics, Networks, Statistics; Overall below 50%"
+PG24CS004,Meera Joshi,meera4@college.edu,6811653542,70.0,75.0,72.0,80.0,66.0,True,True,A,A,A,A+,B+,8.06,363.0,72.6,PASS,False,
+PG24CS018,Anita More,anita18@college.edu,7837908549,64.0,89.0,52.0,78.0,40.0,True,True,B+,A+,B,A,C,7.25,323.0,64.6,PASS,False,
+PG24CS041,Sneha More,sneha41@college.edu,8964004731,62.0,55.0,67.0,88.0,69.0,True,True,B+,B,B+,A+,B+,7.12,341.0,68.2,PASS,False,
+PG24CS052,Riya Kulkarni,riya52@college.edu,7098671286,74.0,72.0,74.0,82.0,58.0,True,True,A,A,A,A+,B,7.94,360.0,72.0,PASS,False,
+PG24CS105,Sneha More,sneha105@college.edu,8480837628,64.0,74.0,58.0,64.0,53.0,True,True,B+,A,B,B+,B,6.94,313.0,62.6,PASS,False,
+PG24CS008,Sneha Patil,sneha8@college.edu,12345,69.0,76.0,57.0,90.0,72.0,False,True,B+,A,B,O,A,7.75,364.0,72.8,PASS,False,
+PG24CS119,Karan Joshi,karan119@college.edu,6182000313,94.0,100.0,76.0,52.0,97.0,True,True,O,O,A,B,O,8.88,419.0,83.8,PASS,False,
+PG24CS020,Diya Patil,diya20@college.edu,12345,75.0,72.0,62.0,87.0,62.0,False,True,A,A,B+,A+,B+,7.88,358.0,71.6,PASS,False,
+PG24CS025,Diya Joshi,diya25@college.edu,8025456739,92.0,,91.0,100.0,97.0,True,True,O,AB,O,O,O,7.5,380.0,76.0,FAIL,True,Absent/missing: DBMS
+PG24CS102,Anita Kulkarni,anita102@college.edu,8203591899,16.0,32.0,64.0,46.0,38.0,True,True,F,F,B+,C,F,2.25,196.0,39.2,FAIL,True,"Failed: Python, DBMS, Statistics; Overall below 50%"
+PG24CS091,Isha Jadhav,isha91@college.edu,9689413564,72.0,68.0,79.0,76.0,79.0,True,True,A,B+,A,A,A,7.75,374.0,74.8,PASS,False,
+PG24CS084,Anita Deshmukh,anita84@college.edu,6578047759,62.0,53.0,48.0,61.0,63.0,True,True,B+,B,C,B+,B+,6.38,287.0,57.4,PASS,False,
+PG24CS034,Riya Shinde,riya34@college.edu,9256706492,86.0,66.0,94.0,74.0,58.0,True,True,A+,B+,O,A,B,8.12,378.0,75.6,PASS,False,
+PG24CS096,Riya Shinde,riya96@college.edu,7067740020,69.0,71.0,74.0,87.0,56.0,True,True,B+,A,A,A+,B,7.69,357.0,71.4,PASS,False,
+PG24CS042,Vikram Joshi,vikram42@college.edu,6351224576,74.0,52.0,55.0,64.0,91.0,True,True,A,B,B,B+,O,7.19,336.0,67.2,PASS,False,
+PG24CS082,Nikhil Patil,nikhil82@college.edu,9925586537,100.0,100.0,100.0,95.0,100.0,True,True,O,O,O,O,O,10.0,495.0,99.0,PASS,False,
+PG24CS036,Karan More,karan36@college.edu,8546658912,43.0,33.0,,76.0,35.0,True,True,C,F,AB,A,F,2.75,187.0,37.4,FAIL,True,"Failed: DBMS, Statistics; Absent/missing: Mathematics; Overall below 50%"
+PG24CS062,Nikhil Kulkarni,nikhil62@college.edu,7109849989,73.0,85.0,99.0,54.0,60.0,True,True,A,A+,O,B,B+,8.12,371.0,74.2,PASS,False,
+PG24CS114,Neha Joshi,neha114#college.edu,6266101208,89.0,63.0,85.0,95.0,100.0,True,False,A+,B+,A+,O,O,8.81,432.0,86.4,PASS,False,
+PG24CS088,Kabir More,kabir88@college.edu,8491913424,43.0,58.0,51.0,83.0,80.0,True,True,C,B,B,A+,A+,6.69,315.0,63.0,PASS,False,
+PG24CS037,Neha Deshmukh,neha37@college.edu,7339655786,74.0,89.0,74.0,69.0,82.0,True,True,A,A+,A,B+,A+,8.19,388.0,77.6,PASS,False,
+PG24CS078,Sneha Jadhav,sneha78@college.edu,7345212954,55.0,37.0,75.0,52.0,47.0,True,True,B,F,A,B,C,4.75,266.0,53.2,FAIL,True,Failed: DBMS
+PG24CS077,Diya Deshmukh,diya77@college.edu,7483909919,88.0,60.0,62.0,70.0,54.0,True,True,A+,B+,B+,A,B,7.56,334.0,66.8,PASS,False,
+PG24CS083,Arjun Jadhav,arjun83@college.edu,9466067701,77.0,78.0,,74.0,91.0,True,True,A,A,AB,A,O,6.75,320.0,64.0,FAIL,True,Absent/missing: Mathematics
+PG24CS072,Sneha Patil,sneha72@college.edu,7513512505,57.0,44.0,58.0,67.0,38.0,True,True,B,C,B,B+,F,5.19,264.0,52.8,FAIL,True,Failed: Statistics
+PG24CS048,Meera Jadhav,meera48@college.edu,7393760633,62.0,62.0,90.0,66.0,67.0,True,True,B+,B+,O,B+,B+,7.56,347.0,69.4,PASS,False,
+PG24CS108,Neha More,neha108@college.edu,9205082843,51.0,72.0,76.0,72.0,45.0,True,True,B,A,A,A,C,7.12,316.0,63.2,PASS,False,
+PG24CS085,Neha Kulkarni,neha85@college.edu,6936833889,78.0,61.0,49.0,64.0,50.0,True,True,A,B+,C,B+,B,6.75,302.0,60.4,PASS,False,
+PG24CS066,Vikram More,vikram66@college.edu,9319337766,78.0,75.0,93.0,72.0,86.0,True,True,A,A,O,A,A+,8.5,404.0,80.8,PASS,False,
+PG24CS001,Meera Joshi,meera1@college.edu,6500265774,80.0,94.0,61.0,77.0,88.0,True,True,A+,O,B+,A,A+,8.69,400.0,80.0,PASS,False,
+PG24CS014,Anita More,anita14@college.edu,6352709577,72.0,91.0,81.0,85.0,54.0,True,True,A,O,A+,A+,B,8.62,383.0,76.6,PASS,False,
+PG24CS075,Karan Jadhav,karan75@college.edu,619295578,94.0,72.0,85.0,68.0,74.0,False,True,O,A,A+,B+,A,8.5,393.0,78.6,PASS,False,
+PG24CS051,Pooja Pawar,pooja51@college.edu,788126851,52.0,60.0,48.0,27.0,72.0,False,True,B,B+,C,F,A,5.19,259.0,51.8,FAIL,True,Failed: Networks
+PG24CS080,Anita Patil,anita80@college.edu,8086891011,68.0,67.0,82.0,29.0,51.0,True,True,B+,B+,A+,F,B,5.94,297.0,59.4,FAIL,True,Failed: Networks
+PG24CS106,Sneha Joshi,sneha106@college.edu,7183665280,63.0,58.0,67.0,63.0,68.0,True,True,B+,B,B+,B+,B+,6.75,319.0,63.8,PASS,False,
+PG24CS067,Arjun Shinde,arjun67@college.edu,9833710909,81.0,60.0,80.0,54.0,61.0,True,True,A+,B+,A+,B,B+,7.69,336.0,67.2,PASS,False,
+PG24CS087,Anita Patil,anita87@college.edu,6126165669,69.0,64.0,63.0,39.0,51.0,True,True,B+,B+,B+,F,B,5.56,286.0,57.2,FAIL,True,Failed: Networks
+PG24CS039,Sneha Patil,sneha39@college.edu,7502141043,44.0,54.0,69.0,44.0,40.0,True,True,C,B,B+,C,C,5.62,251.0,50.2,PASS,False,
+PG24CS060,Pooja Joshi,pooja60@college.edu,7398826513,61.0,92.0,100.0,73.0,57.0,True,True,B+,O,O,A,B,8.38,383.0,76.6,PASS,False,
+PG24CS028,Neha Deshmukh,neha28@college.edu,8683629854,92.0,90.0,73.0,66.0,61.0,True,True,O,O,A,B+,B+,8.69,382.0,76.4,PASS,False,
+PG24CS033,Isha Joshi,isha33@college.edu,7452646842,42.0,91.0,38.0,46.0,37.0,True,True,C,O,F,C,F,4.69,254.0,50.8,FAIL,True,"Failed: Mathematics, Statistics"
