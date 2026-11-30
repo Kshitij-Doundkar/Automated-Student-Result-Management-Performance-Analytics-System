@@ -36,7 +36,8 @@ python main.py
 ![Grades](Graphs/grade_distribution.png)
 
 ## Screenshots
-Add at least two terminal screenshots to `screenshots/` and link them here.
+<img width="992" height="1017" alt="Screenshot 2026-11-30 163936" src="https://github.com/user-attachments/assets/b515c7bc-491f-4a1c-9197-ef0366202ac5" />
+
 
 ## Resume bullet
 Built an automated student result analytics system that processes exam data for 100+ records
