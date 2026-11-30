@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS059
+Name    : Riya Jadhav
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      60      B+
+DBMS                 4      52       B
+Mathematics          3      58       B
+Networks             3      39       F
+Statistics           2      47       C
+----------------------------------------------
+Total      : 256 / 500
+Percentage : 51.2%
+CGPA       : 5.0
+Result     : FAIL
+AT RISK    : Failed: Networks
+==============================================

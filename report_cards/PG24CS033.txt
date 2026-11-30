@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS033
+Name    : Isha Joshi
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      42       C
+DBMS                 4      91       O
+Mathematics          3      38       F
+Networks             3      46       C
+Statistics           2      37       F
+----------------------------------------------
+Total      : 254 / 500
+Percentage : 50.8%
+CGPA       : 4.69
+Result     : FAIL
+AT RISK    : Failed: Mathematics, Statistics
+==============================================

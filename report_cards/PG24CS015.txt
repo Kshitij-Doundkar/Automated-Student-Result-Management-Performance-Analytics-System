@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS015
+Name    : Kabir Kulkarni
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      69      B+
+DBMS                 4      32       F
+Mathematics          3      67      B+
+Networks             3      76       A
+Statistics           2      71       A
+----------------------------------------------
+Total      : 315 / 500
+Percentage : 63.0%
+CGPA       : 5.56
+Result     : FAIL
+AT RISK    : Failed: DBMS
+==============================================

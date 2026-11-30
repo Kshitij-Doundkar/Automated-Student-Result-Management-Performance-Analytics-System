@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS078
+Name    : Sneha Jadhav
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      55       B
+DBMS                 4      37       F
+Mathematics          3      75       A
+Networks             3      52       B
+Statistics           2      47       C
+----------------------------------------------
+Total      : 266 / 500
+Percentage : 53.2%
+CGPA       : 4.75
+Result     : FAIL
+AT RISK    : Failed: DBMS
+==============================================

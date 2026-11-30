@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS072
+Name    : Sneha Patil
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      57       B
+DBMS                 4      44       C
+Mathematics          3      58       B
+Networks             3      67      B+
+Statistics           2      38       F
+----------------------------------------------
+Total      : 264 / 500
+Percentage : 52.8%
+CGPA       : 5.19
+Result     : FAIL
+AT RISK    : Failed: Statistics
+==============================================

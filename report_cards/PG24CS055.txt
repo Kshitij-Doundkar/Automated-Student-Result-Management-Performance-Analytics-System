@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS055
+Name    : Pooja Pawar
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      39       F
+DBMS                 4      47       C
+Mathematics          3      32       F
+Networks             3      18       F
+Statistics           2      53       B
+----------------------------------------------
+Total      : 189 / 500
+Percentage : 37.8%
+CGPA       : 2.0
+Result     : FAIL
+AT RISK    : Failed: Python, Mathematics, Networks; Overall below 50%
+==============================================

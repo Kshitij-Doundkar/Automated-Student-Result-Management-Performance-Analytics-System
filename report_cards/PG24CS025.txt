@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS025
+Name    : Diya Joshi
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      92       O
+DBMS                 4      AB      AB
+Mathematics          3      91       O
+Networks             3     100       O
+Statistics           2      97       O
+----------------------------------------------
+Total      : 380 / 500
+Percentage : 76.0%
+CGPA       : 7.5
+Result     : FAIL
+AT RISK    : Absent/missing: DBMS
+==============================================

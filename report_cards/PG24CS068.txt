@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS068
+Name    : Meera Patil
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      32       F
+DBMS                 4      29       F
+Mathematics          3      56       B
+Networks             3      22       F
+Statistics           2      30       F
+----------------------------------------------
+Total      : 169 / 500
+Percentage : 33.8%
+CGPA       : 1.12
+Result     : FAIL
+AT RISK    : Failed: Python, DBMS, Networks, Statistics; Overall below 50%
+==============================================

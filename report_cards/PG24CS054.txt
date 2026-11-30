@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS054
+Name    : Karan More
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      33       F
+DBMS                 4      14       F
+Mathematics          3      40       C
+Networks             3      58       B
+Statistics           2      45       C
+----------------------------------------------
+Total      : 190 / 500
+Percentage : 38.0%
+CGPA       : 2.69
+Result     : FAIL
+AT RISK    : Failed: Python, DBMS; Overall below 50%
+==============================================

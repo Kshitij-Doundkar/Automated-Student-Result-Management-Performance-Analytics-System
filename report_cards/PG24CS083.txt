@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS083
+Name    : Arjun Jadhav
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      77       A
+DBMS                 4      78       A
+Mathematics          3      AB      AB
+Networks             3      74       A
+Statistics           2      91       O
+----------------------------------------------
+Total      : 320 / 500
+Percentage : 64.0%
+CGPA       : 6.75
+Result     : FAIL
+AT RISK    : Absent/missing: Mathematics
+==============================================

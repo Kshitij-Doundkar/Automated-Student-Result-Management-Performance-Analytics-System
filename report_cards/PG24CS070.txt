@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS070
+Name    : Nikhil Shinde
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      AB      AB
+DBMS                 4      58       B
+Mathematics          3      79       A
+Networks             3      53       B
+Statistics           2      60      B+
+----------------------------------------------
+Total      : 250 / 500
+Percentage : 50.0%
+CGPA       : 5.0
+Result     : FAIL
+AT RISK    : Absent/missing: Python
+==============================================

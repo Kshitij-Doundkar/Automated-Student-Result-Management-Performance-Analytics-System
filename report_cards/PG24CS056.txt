@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS056
+Name    : Isha Shinde
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      56       B
+DBMS                 4      42       C
+Mathematics          3      35       F
+Networks             3      44       C
+Statistics           2      17       F
+----------------------------------------------
+Total      : 194 / 500
+Percentage : 38.8%
+CGPA       : 3.69
+Result     : FAIL
+AT RISK    : Failed: Mathematics, Statistics; Overall below 50%
+==============================================

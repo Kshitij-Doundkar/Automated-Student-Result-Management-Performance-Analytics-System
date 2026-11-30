@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS087
+Name    : Anita Patil
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      69      B+
+DBMS                 4      64      B+
+Mathematics          3      63      B+
+Networks             3      39       F
+Statistics           2      51       B
+----------------------------------------------
+Total      : 286 / 500
+Percentage : 57.2%
+CGPA       : 5.56
+Result     : FAIL
+AT RISK    : Failed: Networks
+==============================================

@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS045
+Name    : Anita Shinde
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      48       C
+DBMS                 4      56       B
+Mathematics          3      47       C
+Networks             3      45       C
+Statistics           2      44       C
+----------------------------------------------
+Total      : 240 / 500
+Percentage : 48.0%
+CGPA       : 5.25
+Result     : PASS
+AT RISK    : Overall below 50%
+==============================================

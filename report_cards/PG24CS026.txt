@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS026
+Name    : Isha Patil
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      53       B
+DBMS                 4      19       F
+Mathematics          3      43       C
+Networks             3      37       F
+Statistics           2      30       F
+----------------------------------------------
+Total      : 182 / 500
+Percentage : 36.4%
+CGPA       : 2.44
+Result     : FAIL
+AT RISK    : Failed: DBMS, Networks, Statistics; Overall below 50%
+==============================================

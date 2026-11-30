@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS010
+Name    : Rohan Patil
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      50       B
+DBMS                 4      AB      AB
+Mathematics          3      60      B+
+Networks             3      56       B
+Statistics           2      82      A+
+----------------------------------------------
+Total      : 248 / 500
+Percentage : 49.6%
+CGPA       : 5.06
+Result     : FAIL
+AT RISK    : Absent/missing: DBMS; Overall below 50%
+==============================================

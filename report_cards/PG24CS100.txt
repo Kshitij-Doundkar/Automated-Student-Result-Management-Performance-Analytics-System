@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS100
+Name    : Anita Kulkarni
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      63      B+
+DBMS                 4      42       C
+Mathematics          3      65      B+
+Networks             3      68      B+
+Statistics           2      39       F
+----------------------------------------------
+Total      : 277 / 500
+Percentage : 55.4%
+CGPA       : 5.62
+Result     : FAIL
+AT RISK    : Failed: Statistics
+==============================================

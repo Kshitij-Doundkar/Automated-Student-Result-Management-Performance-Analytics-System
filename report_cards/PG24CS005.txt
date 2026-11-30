@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS005
+Name    : Isha Deshmukh
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      11       F
+DBMS                 4      31       F
+Mathematics          3      38       F
+Networks             3      AB      AB
+Statistics           2      41       C
+----------------------------------------------
+Total      : 121 / 500
+Percentage : 24.2%
+CGPA       : 0.62
+Result     : FAIL
+AT RISK    : Failed: Python, DBMS, Mathematics; Absent/missing: Networks; Overall below 50%
+==============================================

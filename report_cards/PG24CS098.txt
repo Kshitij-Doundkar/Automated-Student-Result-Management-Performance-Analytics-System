@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS098
+Name    : Meera Shinde
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      90       O
+DBMS                 4      AB      AB
+Mathematics          3      82      A+
+Networks             3      64      B+
+Statistics           2      82      A+
+----------------------------------------------
+Total      : 318 / 500
+Percentage : 63.6%
+CGPA       : 6.62
+Result     : FAIL
+AT RISK    : Absent/missing: DBMS
+==============================================

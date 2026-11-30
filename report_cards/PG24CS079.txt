@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS079
+Name    : Riya Joshi
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      63      B+
+DBMS                 4      AB      AB
+Mathematics          3      85      A+
+Networks             3      49       C
+Statistics           2      77       A
+----------------------------------------------
+Total      : 274 / 500
+Percentage : 54.8%
+CGPA       : 5.38
+Result     : FAIL
+AT RISK    : Absent/missing: DBMS
+==============================================

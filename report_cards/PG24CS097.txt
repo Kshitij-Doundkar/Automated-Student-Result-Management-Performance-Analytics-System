@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS097
+Name    : Riya Shinde
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      29       F
+DBMS                 4      26       F
+Mathematics          3      39       F
+Networks             3      52       B
+Statistics           2      51       B
+----------------------------------------------
+Total      : 197 / 500
+Percentage : 39.4%
+CGPA       : 1.88
+Result     : FAIL
+AT RISK    : Failed: Python, DBMS, Mathematics; Overall below 50%
+==============================================

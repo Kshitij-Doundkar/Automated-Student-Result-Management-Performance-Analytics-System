@@ -1,0 +1,20 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No : PG24CS065
+Name    : Pooja Patil
+----------------------------------------------
+Subject        Credits   Marks   Grade
+----------------------------------------------
+Python               4      21       F
+DBMS                 4      67      B+
+Mathematics          3      57       B
+Networks             3      35       F
+Statistics           2      68      B+
+----------------------------------------------
+Total      : 248 / 500
+Percentage : 49.6%
+CGPA       : 3.75
+Result     : FAIL
+AT RISK    : Failed: Python, Networks; Overall below 50%
+==============================================
